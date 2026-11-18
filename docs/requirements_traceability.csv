@@ -1,0 +1,6 @@
+requirement_id,feature,component,task,test_id,acceptance_criterion,status
+R3-01,Import Netscape HTML,engine.ExportParser and store.Library,D3-03,T3-01,"Nested folders, duplicates and malformed entries",Passed locally
+R3-02,Normalize title URL and folder,engine.tokens and engine.frequencies,D3-03,T3-02,AND and OR with absent terms,Passed locally
+R3-03,Build deterministic inverted index,engine.Index and store.Library.rebuild,D3-03,T3-03,Stable ties and repeatable rebuild,Passed locally
+R3-04,Support explicit AND and OR searches,engine.query_terms and engine.Index.search,D3-03,T3-04,Empty query and punctuation or Unicode normalization,Passed locally
+R3-05,Rank by term frequency and explain,engine.Index.rank and browser result details,D3-03,T3-05,Correct ranking and no outbound requests during import or search,Passed locally

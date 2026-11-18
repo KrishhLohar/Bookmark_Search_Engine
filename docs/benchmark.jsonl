@@ -1,0 +1,5 @@
+{"python": "3.12.13", "platform": "Darwin", "platform_version": "26.5.1", "arch": "arm64", "bookmarks": 20000, "terms": 20507, "repeats": 7, "lookups_per_repeat": 12, "index_build_ms": 111.275, "scan_preparation_ms": 80.889}
+{"mode": "or", "terms": ["rare", "topic17"], "results": 218, "index_ms": 0.146, "scan_ms": 3.704}
+{"mode": "and", "terms": ["rare", "reference"], "results": 184, "index_ms": 0.343, "scan_ms": 5.518}
+{"mode": "or", "terms": ["reference", "collection"], "results": 20000, "index_ms": 12.231, "scan_ms": 12.167}
+{"mode": "and", "terms": ["rare", "unknown"], "results": 0, "index_ms": 0.003, "scan_ms": 3.616}

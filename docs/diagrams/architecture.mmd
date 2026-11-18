@@ -1,0 +1,8 @@
+flowchart LR
+  A["Netscape HTML"] --> B["Validate & parse"]
+  B --> C["Versioned JSON"]
+  C -->|Build or rebuild| D["Inverted index"]
+  E["Search request"] --> D
+  D --> F["Rank & explain"]
+  F --> G["Local browser"]
+  B -->|Invalid input| G

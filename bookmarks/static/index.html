@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search your browser bookmark library on this device.">
+  <title>Bookmark Search Engine</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="/favicon.png">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to search</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="/"><span class="brand-icon" aria-hidden="true"><i></i></span>Bookmark Search<span class="brand-tail"> Engine</span></a>
+      <div class="top-actions">
+        <span class="offline"><i></i> Local library</span>
+        <button class="primary" id="import" type="button"><span aria-hidden="true">↑</span> Import bookmarks</button>
+        <input id="file" type="file" accept=".html,.htm,text/html" hidden>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <aside aria-label="Library navigation">
+      <h2>Library</h2>
+      <nav id="folders" aria-label="Bookmark folders"></nav>
+      <div class="sidebar-tools">
+        <h2>Library tools</h2>
+        <button id="sample" type="button"><span aria-hidden="true">＋</span> Load sample</button>
+        <button id="rebuild" type="button"><span aria-hidden="true">↻</span> Rebuild index</button>
+        <a href="/sample.html" download><span aria-hidden="true">↓</span> Download sample</a>
+      </div>
+      <p class="privacy"><span aria-hidden="true">●</span> Your bookmarks stay on this device.</p>
+    </aside>
+    <main id="main" tabindex="-1">
+      <section class="hero" aria-labelledby="headline">
+        <div class="hero-art" aria-hidden="true"><div class="sheet back"></div><div class="sheet front"><i></i><b></b><b></b><b></b></div><div class="sparkle">✦</div><div class="sparkle small">✦</div></div>
+        <h1 id="headline">Find what you saved.</h1>
+        <p>Search titles, URLs, and folders in your bookmark library.</p>
+        <form id="search-form">
+          <div class="search-box">
+            <span class="glass" aria-hidden="true"></span>
+            <label class="sr-only" for="query">Search bookmarks</label>
+            <input id="query" type="search" placeholder="Try “design” or “search index”" maxlength="256" autocomplete="off">
+            <button class="primary" type="submit">Search</button>
+          </div>
+          <fieldset>
+            <legend>Match</legend>
+            <label><input name="mode" type="radio" value="and" checked><span>AND <small>All terms</small></span></label>
+            <label><input name="mode" type="radio" value="or"><span>OR <small>Any term</small></span></label>
+          </fieldset>
+        </form>
+      </section>
+      <div id="notice" role="status" class="notice" hidden></div>
+      <section class="library" aria-labelledby="results-title">
+        <header class="section-header">
+          <div><h2 id="results-title">All bookmarks</h2><p id="summary" role="status">Opening library…</p></div>
+          <button id="clear" class="subtle" type="button" hidden>Clear search</button>
+        </header>
+        <div id="results" class="results"></div>
+        <nav id="pagination" aria-label="Result pages" hidden>
+          <button id="previous" class="subtle" type="button">← Previous</button>
+          <span id="page"></span>
+          <button id="next" class="subtle" type="button">Next →</button>
+        </nav>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
